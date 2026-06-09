@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Water drop body -->
+    <path
+        android:fillColor="@color/water_blue"
+        android:pathData="M54,28 C54,28 36,48 36,62 C36,71.9 44.1,80 54,80 C63.9,80 72,71.9 72,62 C72,48 54,28 54,28 Z" />
+    <!-- Highlight -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M48,44 L54,30 L60,44 C64,52 60,60 54,60 C48,60 44,52 48,44 Z" />
+</vector>
